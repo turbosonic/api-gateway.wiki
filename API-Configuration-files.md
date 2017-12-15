@@ -98,7 +98,7 @@ name: "/mobile/v1"
 ```
 
 ### 🏖 Destinations
-Every endpoint has a least one destination, this is where the gateway will forward the request on to for the endpoint to be handled, exposing the right endpoints of your microservices to the outside world and hiding others. This is really simple for PUT, POST and DELETE requests; endpoints and destinations have a one-to-one relationship. However, GET requests can have multiple destinations for a single endpoint, this is known as [Request Bundling](#) and helps to speed up your API by making the gateway do multiple GET requests rather than the client.
+Every endpoint has a least one destination, this is where the gateway will forward the request on to for the request to be handled, exposing the right endpoints of your microservices to the outside world and hiding others. This is really simple for PUT, POST and DELETE requests; endpoints and destinations have a one-to-one relationship. However, GET requests can have multiple destinations for a single endpoint, this is known as [Request Bundling](#) and helps to speed up your API by making the gateway do multiple GET requests rather than the client.
 
 Variables are passed through using the same semicolon notation used in the endpoint specification e.g. `:user_id`
 
