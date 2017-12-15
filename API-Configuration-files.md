@@ -1,5 +1,5 @@
 ## ❓ What is a configuration file?
-And API configuration file is written in a `.yaml` and is loaded into the API at runtime, it consists of all of your API configuration, including rules and routing and because it is loaded in at runtime there is no database and ultra-fast request handling.
+An API configuration file is written in a `.yaml` and is loaded into the API at runtime, it consists of all of your API configuration, including rules and routing and because it is loaded in at runtime there is no database and ultra-fast request handling.
 
 ## ⚙️ What does it consist of?
 
